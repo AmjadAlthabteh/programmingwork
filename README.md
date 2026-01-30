@@ -5,7 +5,7 @@ Thread-safe fixed-size memory pool for game-engine workloads in modern C++.
 ## What
 
 A small, focused memory pool that pre-allocates memory once and reuses
-fixed-size blocks. It’s designed for allocating lots of small objects—such as
+fixed-size blocks. It's designed for allocating lots of small objects—such as
 bullets, particles, or ECS components—where performance and consistency matter.
 
 ##
